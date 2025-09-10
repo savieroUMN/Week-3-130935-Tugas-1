@@ -1,0 +1,30 @@
+1.Array multidimensi adalah array dengan lebih dari satu dimensi. Bentuk yang paling umum adalah array dua dimensi (array 2D), yang dapat dilihat sebagai tabel dengan baris dan kolom. Juga ada array 3D atau lebih, yang dapat divisualisasikan sebagai "array dalam array." Dalam Java, array multidimensi sebenarnya adalah array dari array.
+
+2.Ada banyak method di kelas String, tapi berikut 13 yang paling sering dipakai:
+-charAt(int index) → Mengambil karakter pada posisi tertentu. Contoh: "Java".charAt(2) → 'v'
+
+-length() → Mengembalikan panjang string. Contoh: "Hello".length() → 5
+
+-substring(int beginIndex) → Mengambil substring mulai dari indeks tertentu sampai akhir. Contoh: "Programming".substring(3) → "gramming"
+
+-substring(int beginIndex, int endIndex) → Mengambil substring dari indeks awal sampai sebelum indeks akhir. Contoh: "Programming".substring(0, 6) → "Progra"
+
+-contains(CharSequence s) → Mengecek apakah string mengandung substring tertentu. Contoh: "Hello World".contains("World") → true
+
+-concat(String str) → Menggabungkan string dengan string lain. Contoh: "Java".concat(" Rocks") → "Java Rocks"
+
+-replace(CharSequence target, CharSequence replacement) → Mengganti substring tertentu dengan yang baru. Contoh: "Java".replace("a", "o") → "Jovo"
+
+-split(String regex) → Memecah string berdasarkan regex/pemisah. Contoh: "A,B,C".split(",") → ["A", "B", "C"]
+
+-toLowerCase() → Mengubah string menjadi huruf kecil semua. Contoh: "HELLO".toLowerCase() → "hello"
+
+-toUpperCase() → Mengubah string menjadi huruf besar semua. Contoh: "hello".toUpperCase() → "HELLO"
+
+-trim() → Menghapus spasi di awal dan akhir string. Contoh: " Java ".trim() → "Java"
+
+-equals(Object another) → Membandingkan apakah string sama persis dengan string lain. Contoh: "Java".equals("java") → false
+
+-equalsIgnoreCase(String another) → Membandingkan string tanpa memperhatikan huruf besar/kecil. Contoh: "Java".equalsIgnoreCase("java") → true
+
+3.String di Java immutable (tidak bisa diubah setelah dibuat). Keuntungannya adalah mempuyai Keamanan (Security) Karena String tidak bisa diubah, data sensitif (seperti password, URL, koneksi database) lebih aman dari perubahan tak sengaja atau manipulasi berbahaya, dan Efisiensi (Caching & Performance) String literal disimpan di String Pool. Jika ada string dengan isi yang sama, Java akan menunjuk ke objek yang sama, sehingga lebih hemat memori. Karena tidak berubah-ubah, string bisa digunakan sebagai key di HashMap / HashTable dengan stabil (hashcode tidak berubah).
